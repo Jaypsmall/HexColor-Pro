@@ -56,10 +56,10 @@
   - Sombras y Matices (Shades & Tints)
  
 <p align="center"> 
-<img src="https://github.com/Jaypsmall/HexColor-Pro/blob/1db2cf75a08088d1d9cbd070cbb85d0afff6f4e1/docs/assets/3n.png" width="20%" />&nbsp; 
-<img src="https://github.com/Jaypsmall/HexColor-Pro/blob/1db2cf75a08088d1d9cbd070cbb85d0afff6f4e1/docs/assets/4n.png" width="20%" />&nbsp;
-<img src="https://github.com/Jaypsmall/HexColor-Pro/blob/1db2cf75a08088d1d9cbd070cbb85d0afff6f4e1/docs/assets/5n.png" width="20%" />&nbsp; 
-<img src="https://github.com/Jaypsmall/HexColor-Pro/blob/1db2cf75a08088d1d9cbd070cbb85d0afff6f4e1/docs/assets/6n.png" width="20%" />&nbsp;   
+<img src="https://github.com/Jaypsmall/HexColor-Pro/blob/1db2cf75a08088d1d9cbd070cbb85d0afff6f4e1/docs/assets/3n.png" width="40%" />&nbsp; 
+<img src="https://github.com/Jaypsmall/HexColor-Pro/blob/1db2cf75a08088d1d9cbd070cbb85d0afff6f4e1/docs/assets/4n.png" width="40%" />&nbsp;
+<img src="https://github.com/Jaypsmall/HexColor-Pro/blob/1db2cf75a08088d1d9cbd070cbb85d0afff6f4e1/docs/assets/5n.png" width="40%" />&nbsp; 
+<img src="https://github.com/Jaypsmall/HexColor-Pro/blob/1db2cf75a08088d1d9cbd070cbb85d0afff6f4e1/docs/assets/6n.png" width="40%" />&nbsp;   
 </p>
 
 ---
