@@ -7,9 +7,9 @@
    <img src="https://img.shields.io/badge/Kotlin-181717?style=flat&logo=kotlin&logoColor=C81AEE" alt="Kotlin">
     <img src="https://img.shields.io/badge/Flutter-181717?style=flat&logo=flutter&logoColor=70B9EC" alt="Flutter">
     <img src="https://img.shields.io/badge/Rust-181717?style=flat&logo=rust&logoColor=FF6000" alt="Rust">
-    <img src="https://img.shields.io/badge/License-PRO-gold" alt="Licencia">
-    <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20Windows%20%7C%20Linux-brightgreen" alt="Platform">
-  </p>
+    <img src="https://img.shields.io/badge/License-181717?-PRO-gold" alt="Licencia">
+    <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20Windows%20%7C%20Linux-brightgreen" alt="Platform">  
+</p>
   
   <br>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="50" alt="Kotlin" /> &nbsp;&nbsp;&nbsp;&nbsp;
