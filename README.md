@@ -12,9 +12,9 @@
 </p>
   
   <br>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="50" alt="Kotlin" /> &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="50" alt="Flutter" /> &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="50" alt="Rust" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="60" alt="Kotlin" /> &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="60" alt="Flutter" /> &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="60" alt="Rust" />
   <br><br>
   
   <a href="https://github.com/Jaypsmall/HexColor-Pro/releases/download/HexColorPro/HexColor_Pro_v1.0.2.apk">
@@ -27,7 +27,7 @@
 
 # ✨ Características Principales
 
-##  <a href="https://www.rust-lang.org" target="_blank"><img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="30" alt="Rust" /></a> 1. Motor Nativo en Rust (`rust_engine`)  <a href="https://www.rust-lang.org" target="_blank"><img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="30" alt="Rust" /></a>
+##  <a href="https://www.rust-lang.org" target="_blank"><img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="35" alt="Rust" /></a> 1. Motor Nativo en Rust (`rust_engine`)  <a href="https://www.rust-lang.org" target="_blank"><img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="35" alt="Rust" /></a>
 
 - **Aceleración C-ABI (FFI)**: Algoritmos de conversión matemática de color escritos en Rust para máximo rendimiento.
 
