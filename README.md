@@ -18,7 +18,7 @@
   <br><br>
   
   <a href="https://github.com/Jaypsmall/HexColor-Pro/releases/download/HexColorPro/HexColor_Pro_v1.0.2.apk">
-    <img src="https://img.shields.io/badge/📥_DESCARGAR_APK_v1.0.2-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
+    <img src="https://img.shields.io/badge/📥_DESCARGAR_HEXCOLOR_PRO_APK_v1.0.2-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
   </a>
 
 </div>
